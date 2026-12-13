@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="गेंदा फूलों की माला">
+  <defs>
+    <radialGradient id="bgm" cx="50%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#7A2317"/>
+      <stop offset=".55" stop-color="#4A120D"/>
+      <stop offset="1" stop-color="#1E0705"/>
+    </radialGradient>
+    <g id="mum">
+      <g fill="#F2A63B">
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(315)"/>
+      </g>
+      <circle r="13" fill="#E8871E"/>
+      <circle r="7" fill="#C4552B"/>
+      <circle r="2.5" fill="#F7C873"/>
+    </g>
+    <g id="mumy">
+      <g fill="#F7C873">
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-19" rx="8.5" ry="19" transform="rotate(315)"/>
+      </g>
+      <circle r="13" fill="#F2A63B"/>
+      <circle r="6.5" fill="#C9791C"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgm)"/>
+  <g fill="#F7C873" opacity=".08">
+    <circle cx="120" cy="420" r="90"/>
+    <circle cx="680" cy="470" r="120"/>
+    <circle cx="400" cy="520" r="70"/>
+  </g>
+
+  <path d="M0 96 C200 168 600 168 800 96" fill="none" stroke="#C9A227" stroke-width="3" opacity=".65"/>
+  <path d="M0 90 C200 162 600 162 800 90" fill="none" stroke="#E8CC8A" stroke-width="1" opacity=".4"/>
+
+  <g stroke="#D9B45C" stroke-width="1.6" opacity=".6">
+    <path d="M110 128 V152"/>
+    <path d="M225 150 V166"/>
+    <path d="M338 160 V172"/>
+    <path d="M462 160 V172"/>
+    <path d="M575 150 V166"/>
+    <path d="M690 128 V152"/>
+  </g>
+
+  <g fill="#3E6338">
+    <ellipse cx="165" cy="168" rx="22" ry="10" transform="rotate(-24 165 168)"/>
+    <ellipse cx="500" cy="180" rx="22" ry="10" transform="rotate(24 500 180)"/>
+    <ellipse cx="632" cy="162" rx="20" ry="9" transform="rotate(28 632 162)"/>
+    <ellipse cx="56" cy="160" rx="20" ry="9" transform="rotate(-28 56 160)"/>
+  </g>
+
+  <use href="#mum" transform="translate(110 158)"/>
+  <use href="#mumy" transform="translate(225 176) scale(1.05)"/>
+  <use href="#mum" transform="translate(338 184) scale(1.1)"/>
+  <use href="#mumy" transform="translate(462 184) scale(1.1)"/>
+  <use href="#mum" transform="translate(575 176) scale(1.05)"/>
+  <use href="#mumy" transform="translate(690 158)"/>
+
+  <use href="#mumy" transform="translate(56 360) scale(.8) rotate(12)"/>
+  <use href="#mum" transform="translate(150 430) scale(.6) rotate(-16)"/>
+  <use href="#mumy" transform="translate(640 400) scale(.72) rotate(18)"/>
+  <use href="#mum" transform="translate(740 450) scale(.55) rotate(-10)"/>
+
+  <g fill="none" stroke="#E8CC8A" stroke-opacity=".2" stroke-width="1.2">
+    <circle cx="400" cy="340" r="200"/>
+    <circle cx="400" cy="340" r="260" stroke-dasharray="2 10"/>
+  </g>
+  <g fill="#F7C873" opacity=".5">
+    <circle cx="210" cy="290" r="2.5"/>
+    <circle cx="590" cy="300" r="2"/>
+    <circle cx="330" cy="500" r="2"/>
+    <circle cx="500" cy="520" r="2.5"/>
+  </g>
+</svg>

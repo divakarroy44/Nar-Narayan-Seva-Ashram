@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>कार्यक्रम एवं आरती समय | नर नारायण सेवा आश्रम</title>
+  <meta name="description" content="नर नारायण सेवा आश्रम, पखांजूर की दैनिक आरती, दर्शन समय और वार्षिक उत्सवों की जानकारी।">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Mukta:wght@300;400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__mantra"><span class="topbar__om">ॐ</span> नमो नारायणाय</p>
+      <p class="topbar__timing">दर्शन: प्रातः <span data-bind="timings.darshanMorning">6:30 – 12:00</span> &nbsp;•&nbsp; सायं <span data-bind="timings.darshanEvening">4:00 – 9:00</span></p>
+      <a class="topbar__phone" href="tel:+919800000000" data-bind-href="contact.phone" data-href-prefix="tel:">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 3.8-2 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2 3.8 1.4v2.8a2 2 0 0 1-2.2 2A17.2 17.2 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+        <span data-bind="contact.phoneDisplay">+91 98XXX XXXXX</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="नर नारायण सेवा आश्रम — होम">
+        <img class="brand__mark" src="assets/logo.svg" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__name">नर नारायण सेवा आश्रम</span>
+          <span class="brand__sub">पखांजूर · कांकेर · छत्तीसगढ़</span>
+        </span>
+      </a>
+      <nav class="nav" id="primaryNav" aria-label="मुख्य नेविगेशन">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">होम</a></li>
+          <li><a class="nav__link" href="about.html">आश्रम परिचय</a></li>
+          <li><a class="nav__link" href="gallery.html">गैलरी</a></li>
+          <li><a class="nav__link is-active" href="events.html" aria-current="page">कार्यक्रम</a></li>
+          <li><a class="nav__link" href="contact.html">संपर्क</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="contact.html#seva">सहयोग करें</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="announce">
+    <div class="container announce__inner">
+      <span class="announce__dot" aria-hidden="true"></span>
+      <p data-bind="announcement">प्रत्येक रविवार भजन संध्या · प्रतिदिन अन्नदान सेवा · जय सत्य हरी 🙏</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="ब्रेडक्रम्ब">
+          <a href="index.html">होम</a><span>/</span><span>कार्यक्रम</span>
+        </nav>
+        <h1>कार्यक्रम एवं आरती समय</h1>
+        <p class="display">Daily aarti &amp; festival calendar</p>
+        <p style="margin-top:.8rem">प्रतिदिन की पूजा-अर्चना से लेकर वर्षभर के उत्सवों तक — सभी जानकारी एक स्थान पर।</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--left" data-reveal>
+          <p class="eyebrow">प्रतिदिन</p>
+          <h2>दैनिक कार्यक्रम</h2>
+          <p>मंदिर में दर्शन एवं आरती का नियमित समय।</p>
+        </div>
+
+        <div class="schedule-wrap">
+          <div class="schedule" data-reveal>
+            <div class="schedule__head">
+              <h2>आरती एवं दर्शन</h2>
+              <span>प्रतिदिन</span>
+            </div>
+            <div id="scheduleRows">
+            <div class="schedule__row">
+              <span class="schedule__time">6:00 AM</span>
+              <span class="schedule__name">मंगला आरती</span>
+              <span class="schedule__note">मंदिर कक्ष</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">6:30 AM</span>
+              <span class="schedule__name">प्रातः दर्शन प्रारंभ</span>
+              <span class="schedule__note">दोपहर 12:00 तक</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">12:00 PM</span>
+              <span class="schedule__name">भोग एवं प्रसाद</span>
+              <span class="schedule__note">भक्तगण प्रसाद ग्रहण करें</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">12:30 – 4:00</span>
+              <span class="schedule__name">दर्शन विश्राम</span>
+              <span class="schedule__note">मंदिर पट बंद</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">4:00 PM</span>
+              <span class="schedule__name">सायं दर्शन प्रारंभ</span>
+              <span class="schedule__note">रात्रि 9:00 तक</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">7:00 PM</span>
+              <span class="schedule__name">संध्या आरती</span>
+              <span class="schedule__note">प्रत्येक रविवार भजन संध्या</span>
+            </div>
+            <div class="schedule__row">
+              <span class="schedule__time">9:00 PM</span>
+              <span class="schedule__name">शयन आरती एवं दर्शन समापन</span>
+              <span class="schedule__note">मंदिर पट बंद</span>
+            </div>
+            </div>
+          </div>
+
+          <aside class="side-note" data-reveal style="--d:.1s">
+            <h3>विशेष सूचना</h3>
+            <p>पर्व एवं विशेष अनुष्ठान के दिनों में दर्शन समय बदल सकता है। कृपया यात्रा से पहले आश्रम से पुष्टि कर लें।</p>
+            <p>प्रत्येक रविवार भजन संध्या तथा प्रतिदिन अन्नदान सेवा होती है। एकादशी एवं पूर्णिमा पर विशेष पूजन एवं भंडारे का आयोजन होता है।</p>
+            <a class="btn btn--primary btn--sm" href="contact.html">जानकारी लें</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow eyebrow--center">वार्षिक उत्सव 2027</p>
+          <h2>पर्व एवं महोत्सव</h2>
+          <p>आश्रम में वर्षभर उत्साह और श्रद्धा के साथ पर्व मनाए जाते हैं।</p>
+        </div>
+        <div class="festival-grid" id="festivalGrid">
+          <article class="festival-card" data-reveal>
+            <span class="festival-card__month">जनवरी</span>
+            <h3>मकर संक्रांति</h3>
+            <p>सूर्योपासना, हवन एवं प्रसाद वितरण।</p>
+            <span class="festival-card__date">14 जनवरी</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.06s">
+            <span class="festival-card__month">फाल्गुन</span>
+            <h3>महाशिवरात्रि</h3>
+            <p>रुद्राभिषेक, भजन एवं रात्रि जागरण।</p>
+            <span class="festival-card__date">तिथि पंचांग अनुसार</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.12s">
+            <span class="festival-card__month">मार्च</span>
+            <h3>होली एवं फाग महोत्सव</h3>
+            <p>फाग गीत, रंगोत्सव एवं विशेष प्रसाद।</p>
+            <span class="festival-card__date">फाल्गुन पूर्णिमा</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.18s">
+            <span class="festival-card__month">अप्रैल</span>
+            <h3>राम नवमी</h3>
+            <p>रामकथा, भजन एवं पूर्णाहुति।</p>
+            <span class="festival-card__date">चैत्र शुक्ल नवमी</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.24s">
+            <span class="festival-card__month">जुलाई</span>
+            <h3>गुरु पूर्णिमा</h3>
+            <p>गुरु वंदन, सत्संग एवं प्रसाद।</p>
+            <span class="festival-card__date">आषाढ़ पूर्णिमा</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.3s">
+            <span class="festival-card__month">अगस्त – सितंबर</span>
+            <h3>श्रीकृष्ण जन्माष्टमी</h3>
+            <p>झूला सजावट, भजन एवं रात्रि उत्सव।</p>
+            <span class="festival-card__date">भाद्रपद कृष्ण अष्टमी</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.36s">
+            <span class="festival-card__month">अक्टूबर</span>
+            <h3>शरद नवरात्रि</h3>
+            <p>दुर्गा पूजन, ज्योति कलश एवं भजन।</p>
+            <span class="festival-card__date">नवरात्रि पर्व</span>
+          </article>
+          <article class="festival-card" data-reveal style="--d:.42s">
+            <span class="festival-card__month">नवंबर</span>
+            <h3>दीपावली एवं अन्नकूट</h3>
+            <p>दीपोत्सव, अन्नकूट एवं भंडारा।</p>
+            <span class="festival-card__date">कार्तिक अमावस्या</span>
+          </article>
+        </div>
+        <div class="note" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <p>पर्वों की तिथियाँ पंचांग पर आधारित हैं और प्रत्येक वर्ष बदलती हैं। कृपया कार्यक्रम से पहले आश्रम से पुष्टि करें।</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="support-card" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--light">उत्सव में सहभागी बनें</p>
+            <h2>विशेष पूजन में आमंत्रित हैं</h2>
+            <p>किसी विशेष अनुष्ठान, भंडारे या उत्सव में सहयोग करने के लिए आश्रम से संपर्क करें। आपका सहयोग सेवा का पुण्य बनेगा।</p>
+          </div>
+          <a class="btn btn--light" href="contact.html">संपर्क करें</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="index.html">
+            <img class="brand__mark" src="assets/logo.svg" alt="" width="52" height="52">
+            <span class="brand__text">
+              <span class="brand__name">नर नारायण सेवा आश्रम</span>
+              <span class="brand__sub">पखांजूर · कांकेर</span>
+            </span>
+          </a>
+          <p>भक्ति, सेवा और संस्कृति का पावन केंद्र। यहाँ प्रतिदिन पूजा, सत्संग, अन्नदान एवं सेवा के कार्य होते हैं।</p>
+          <div class="social">
+            <a href="https://wa.me/919800000000" aria-label="व्हाट्सएप" target="_blank" rel="noopener" data-bind-href="contact.whatsapp" data-href-prefix="https://wa.me/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.8 8.2c.2 2.9 2.9 5.6 5.8 5.8l1.1-1.4 1.9.9v1.4c0 .6-.6 1.1-1.2 1a8.9 8.9 0 0 1-7.5-7.5c-.1-.6.4-1.2 1-1.2h1.3l.9 1.9-1.3 1.1Z"/></svg>
+            </a>
+            <a href="#" aria-label="फेसबुक">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.4-3.7 3.8v2H8v2.8h2.5v7h3Z"/></svg>
+            </a>
+            <a href="#" aria-label="इंस्टाग्राम">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="यूट्यूब">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="5.5" width="18.4" height="13" rx="4"/><path d="m10.2 9.2 5 2.8-5 2.8Z" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3>त्वरित लिंक</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">होम</a></li>
+            <li><a href="about.html">आश्रम परिचय</a></li>
+            <li><a href="gallery.html">गैलरी</a></li>
+            <li><a href="events.html">कार्यक्रम</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>दर्शन एवं आरती</h3>
+          <ul class="footer-times">
+            <li><span>मंगला आरती</span><span data-bind="timings.aartiMorning">6:00 AM</span></li>
+            <li><span>प्रातः दर्शन</span><span data-bind="timings.darshanMorning">6:30 – 12:00</span></li>
+            <li><span>भोग</span><span>12:00 PM</span></li>
+            <li><span>संध्या आरती</span><span data-bind="timings.aartiEvening">7:00 PM</span></li>
+            <li><span>सायं दर्शन</span><span data-bind="timings.darshanEvening">4:00 – 9:00</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>संपर्क</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.6"/></svg>
+              <span data-bind-template="{contact.addressLine1}, {contact.addressLine2}, {contact.addressLine3}">नर नारायण सेवा आश्रम, पखांजूर, जिला कांकेर, छत्तीसगढ़ – 494776</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 3.8-2 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2 3.8 1.4v2.8a2 2 0 0 1-2.2 2A17.2 17.2 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+              <a href="tel:+919800000000" data-bind-href="contact.phone" data-href-prefix="tel:" data-bind="contact.phoneDisplay">+91 98XXX XXXXX</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.8 7 8.2 6 8.2-6"/></svg>
+              <a href="mailto:info@narnarayanashram.org" data-bind-href="contact.email" data-href-prefix="mailto:" data-bind="contact.email">info@narnarayanashram.org</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> नर नारायण सेवा आश्रम, पखांजूर। सर्वाधिकार सुरक्षित।<span class="footer-credit">Designed &amp; Developed by <strong>Er. Divakar Roy</strong></span></p>
+        <p class="display">धर्म · सेवा · संस्कृति</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" width="640" height="720" role="img" aria-label="नर नारायण मंदिर का चित्रण">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFE9B8" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#F7C873" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#F7C873" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E8"/>
+      <stop offset=".55" stop-color="#F6E7C4"/>
+      <stop offset="1" stop-color="#E7D1A0"/>
+    </linearGradient>
+    <linearGradient id="stoneLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFBF0"/>
+      <stop offset="1" stop-color="#E9D5A8"/>
+    </linearGradient>
+    <linearGradient id="stoneDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4CC98"/>
+      <stop offset="1" stop-color="#C9A66B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6D98F"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="320" cy="350" r="260" fill="url(#halo)"/>
+  <circle cx="320" cy="350" r="238" fill="none" stroke="#F7C873" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 8"/>
+
+  <g stroke="#5A1710" stroke-opacity=".4" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M92 186q7-8 14 0 7-8 14 0"/>
+    <path d="M526 148q6-7 12 0 6-7 12 0"/>
+    <path d="M556 196q4-5 9 0 4-5 9 0"/>
+  </g>
+
+  <g fill="#F7C873" opacity=".55">
+    <ellipse cx="112" cy="300" rx="4" ry="8" transform="rotate(-24 112 300)"/>
+    <ellipse cx="532" cy="330" rx="4" ry="8" transform="rotate(28 532 330)"/>
+    <ellipse cx="480" cy="268" rx="3" ry="6" transform="rotate(18 480 268)"/>
+    <ellipse cx="168" cy="250" rx="3" ry="6" transform="rotate(-18 168 250)"/>
+  </g>
+
+  <ellipse cx="320" cy="662" rx="278" ry="20" fill="#2A0A08" opacity=".28"/>
+
+  <!-- platform -->
+  <rect x="36" y="628" width="568" height="20" rx="4" fill="#3D0F0B"/>
+  <rect x="64" y="608" width="512" height="20" rx="4" fill="#4A120D"/>
+  <rect x="92" y="590" width="456" height="18" rx="4" fill="#5A1710"/>
+  <rect x="36" y="628" width="568" height="2.5" fill="#D9B45C" opacity=".55"/>
+  <rect x="64" y="608" width="512" height="2.5" fill="#D9B45C" opacity=".55"/>
+  <rect x="92" y="590" width="456" height="2.5" fill="#D9B45C" opacity=".6"/>
+
+  <!-- side shrines -->
+  <g>
+    <rect x="106" y="506" width="76" height="84" fill="url(#stone)"/>
+    <rect x="96" y="492" width="96" height="16" rx="3" fill="url(#stoneDark)"/>
+    <rect x="96" y="490" width="96" height="2.5" fill="#D9B45C" opacity=".7"/>
+    <path d="M96 492 C104 456 118 432 144 420 C170 432 184 456 192 492 Z" fill="url(#stoneLight)" stroke="#8A5A2B" stroke-opacity=".2"/>
+    <ellipse cx="144" cy="418" rx="20" ry="6" fill="#D9B45C" opacity=".85"/>
+    <rect x="142" y="406" width="4" height="9" rx="1" fill="#D9B45C"/>
+    <circle cx="144" cy="402" r="4.5" fill="#E8871E"/>
+    <path d="M134 590 V550 a10 10 0 0 1 20 0 V590 Z" fill="#3D0F0B"/>
+    <path d="M134 590 V550 a10 10 0 0 1 20 0 V590" fill="none" stroke="#D9B45C" stroke-width="1.4" stroke-opacity=".6"/>
+  </g>
+  <g>
+    <rect x="458" y="506" width="76" height="84" fill="url(#stone)"/>
+    <rect x="448" y="492" width="96" height="16" rx="3" fill="url(#stoneDark)"/>
+    <rect x="448" y="490" width="96" height="2.5" fill="#D9B45C" opacity=".7"/>
+    <path d="M448 492 C456 456 470 432 496 420 C522 432 536 456 544 492 Z" fill="url(#stoneLight)" stroke="#8A5A2B" stroke-opacity=".2"/>
+    <ellipse cx="496" cy="418" rx="20" ry="6" fill="#D9B45C" opacity=".85"/>
+    <rect x="494" y="406" width="4" height="9" rx="1" fill="#D9B45C"/>
+    <circle cx="496" cy="402" r="4.5" fill="#E8871E"/>
+    <path d="M486 590 V550 a10 10 0 0 1 20 0 V590 Z" fill="#3D0F0B"/>
+    <path d="M486 590 V550 a10 10 0 0 1 20 0 V590" fill="none" stroke="#D9B45C" stroke-width="1.4" stroke-opacity=".6"/>
+  </g>
+
+  <!-- main body -->
+  <rect x="212" y="432" width="216" height="158" fill="url(#stone)"/>
+  <rect x="214" y="432" width="12" height="158" fill="url(#stoneDark)"/>
+  <rect x="414" y="432" width="12" height="158" fill="url(#stoneDark)"/>
+  <rect x="276" y="432" width="8" height="158" fill="url(#stoneDark)" opacity=".8"/>
+  <rect x="356" y="432" width="8" height="158" fill="url(#stoneDark)" opacity=".8"/>
+  <rect x="212" y="462" width="216" height="5" fill="#B98A2E" opacity=".3"/>
+  <rect x="212" y="584" width="216" height="6" fill="#C9A66B" opacity=".55"/>
+
+  <!-- cornice -->
+  <rect x="198" y="416" width="244" height="18" rx="3" fill="url(#stoneDark)"/>
+  <rect x="198" y="414" width="244" height="3" fill="#D9B45C" opacity=".8"/>
+  <g fill="#B98A2E" opacity=".35">
+    <rect x="208" y="432" width="8" height="6"/>
+    <rect x="228" y="432" width="8" height="6"/>
+    <rect x="404" y="432" width="8" height="6"/>
+    <rect x="424" y="432" width="8" height="6"/>
+  </g>
+
+  <!-- shikhara -->
+  <path d="M198 416 C218 330 254 248 320 196 C386 248 422 330 442 416 Z" fill="url(#stoneLight)" stroke="#8A5A2B" stroke-opacity=".22"/>
+  <g fill="none" stroke="#B98A2E" stroke-opacity=".4" stroke-width="1.4">
+    <path d="M240 348 Q320 362 400 348"/>
+    <path d="M262 300 Q320 312 378 300"/>
+    <path d="M284 254 Q320 263 356 254"/>
+  </g>
+  <path d="M320 196 L320 416" stroke="#B98A2E" stroke-opacity=".18" stroke-width="1.2"/>
+
+  <!-- amalaka + kalash -->
+  <ellipse cx="320" cy="184" rx="54" ry="14" fill="url(#stoneDark)"/>
+  <ellipse cx="320" cy="171" rx="34" ry="10" fill="url(#stone)"/>
+  <rect x="314" y="156" width="12" height="14" rx="2" fill="#D9B45C"/>
+  <ellipse cx="320" cy="150" rx="19" ry="14" fill="url(#gold)"/>
+  <rect x="316" y="132" width="8" height="7" fill="#D9B45C"/>
+  <path d="M320 128 L314 112 L326 112 Z" fill="#D9B45C"/>
+  <circle cx="320" cy="107" r="3.5" fill="#E8871E"/>
+  <path d="M320 104 V78" stroke="#D9B45C" stroke-width="2"/>
+  <path d="M321 79 Q348 84 372 90 Q348 96 321 102 Z" fill="#E8871E"/>
+  <circle cx="320" cy="76" r="3" fill="#D9B45C"/>
+
+  <!-- door -->
+  <path d="M292 590 V512 a28 28 0 0 1 56 0 V590 Z" fill="#2A0A08"/>
+  <path d="M298 590 V514 a22 22 0 0 1 44 0 V590 Z" fill="#4A120D"/>
+  <path d="M292 590 V512 a28 28 0 0 1 56 0 V590" fill="none" stroke="#D9B45C" stroke-width="2.5" stroke-opacity=".85"/>
+  <path d="M320 520 V588" stroke="#D9B45C" stroke-width="1.2" stroke-opacity=".35"/>
+  <circle cx="311" cy="552" r="2.2" fill="#F7C873" opacity=".9"/>
+  <circle cx="329" cy="552" r="2.2" fill="#F7C873" opacity=".9"/>
+  <rect x="284" y="586" width="72" height="6" rx="3" fill="#D9B45C" opacity=".8"/>
+
+  <!-- niches -->
+  <path d="M240 590 V552 a11 11 0 0 1 22 0 V590 Z" fill="#5A1710" opacity=".55"/>
+  <path d="M240 590 V552 a11 11 0 0 1 22 0 V590" fill="none" stroke="#D9B45C" stroke-width="1.2" stroke-opacity=".45"/>
+  <path d="M378 590 V552 a11 11 0 0 1 22 0 V590 Z" fill="#5A1710" opacity=".55"/>
+  <path d="M378 590 V552 a11 11 0 0 1 22 0 V590" fill="none" stroke="#D9B45C" stroke-width="1.2" stroke-opacity=".45"/>
+
+  <!-- flags on side shrines -->
+  <path d="M144 402 V382" stroke="#D9B45C" stroke-width="1.4"/>
+  <path d="M145 383 L160 387 L145 392 Z" fill="#E8871E"/>
+</svg>
