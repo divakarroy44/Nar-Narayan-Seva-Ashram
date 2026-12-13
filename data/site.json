@@ -1,0 +1,67 @@
+{
+  "announcement": "प्रत्येक रविवार भजन संध्या · प्रतिदिन अन्नदान सेवा · जय सत्य हरी 🙏",
+  "contact": {
+    "phoneDisplay": "+91 98XXX XXXXX",
+    "phone": "+919800000000",
+    "whatsapp": "919800000000",
+    "email": "info@narnarayanashram.org",
+    "addressLine1": "नर नारायण सेवा आश्रम",
+    "addressLine2": "पखांजूर, जिला कांकेर",
+    "addressLine3": "छत्तीसगढ़ – 494776",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Satyanand+Aashram+Pakhanjur+Chhattisgarh",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3748.546228076238!2d80.6230781!3d20.027550899999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2dcd8498c6e711%3A0xb97280c220e7c3a7!2sSatyanand%20Aashram!5e0!3m2!1sen!2sin!4v1786107574532!5m2!1sen!2sin"
+  },
+  "timings": {
+    "darshanMorning": "6:30 – 12:00",
+    "darshanEvening": "4:00 – 9:00",
+    "aartiMorning": "6:00 AM",
+    "aartiEvening": "7:00 PM",
+    "sunday": "प्रत्येक रविवार भजन संध्या"
+  },
+  "guru": {
+    "name": "श्रीमद स्वामी सत्यानंद परमहंस जी",
+    "english": "Shrimad Swami Satyanand Paramhansh Ji",
+    "hindi": "पूज्य गुरुदेव श्रीमद स्वामी सत्यानंद परमहंस जी आध्यात्मिक मार्गदर्शन, सेवा और मानव कल्याण के लिए समर्पित हैं। उनके मार्गदर्शन में आश्रम में प्रेम, पवित्रता और सेवा का वातावरण है।",
+    "englishText": "Shrimad Swami Satyanand Paramhansh Ji guides devotees towards spirituality, devotion, peace and selfless service.",
+    "photo": "assets/photos/guru.jpg"
+  },
+  "donation": {
+    "note": "अन्नदान, गौ सेवा एवं संस्कार शिक्षा जैसे कार्यों में सहयोग के लिए आश्रम से संपर्क करें। बैंक / UPI विवरण शीघ्र ही यहाँ जोड़ा जाएगा।",
+    "upi": "",
+    "bankName": "",
+    "accountName": "नर नारायण सेवा आश्रम",
+    "accountNumber": "",
+    "ifsc": "",
+    "branch": ""
+  },
+  "schedule": [
+    { "time": "6:00 AM", "name": "मंगला आरती", "note": "मंदिर कक्ष" },
+    { "time": "6:30 AM", "name": "प्रातः दर्शन प्रारंभ", "note": "दोपहर 12:00 तक" },
+    { "time": "12:00 PM", "name": "भोग एवं प्रसाद", "note": "भक्तगण प्रसाद ग्रहण करें" },
+    { "time": "12:30 – 4:00", "name": "दर्शन विश्राम", "note": "मंदिर पट बंद" },
+    { "time": "4:00 PM", "name": "सायं दर्शन प्रारंभ", "note": "रात्रि 9:00 तक" },
+    { "time": "7:00 PM", "name": "संध्या आरती", "note": "प्रत्येक रविवार भजन संध्या" },
+    { "time": "9:00 PM", "name": "शयन आरती एवं दर्शन समापन", "note": "मंदिर पट बंद" }
+  ],
+  "gallery": [
+    { "src": "assets/photos/hero-1.jpg", "category": "मंदिर", "title": "आश्रम दर्शन", "sub": "नर नारायण सेवा आश्रम", "alt": "नर नारायण सेवा आश्रम का दृश्य" },
+    { "src": "assets/photos/hero-2.jpg", "category": "मंदिर", "title": "आश्रम प्रांगण", "sub": "पखांजूर, कांकेर", "alt": "आश्रम का प्रांगण" },
+    { "src": "assets/photos/hero-3.jpg", "category": "मंदिर", "title": "आश्रम की झलक", "sub": "भक्ति और शांति", "alt": "आश्रम की एक झलक" },
+    { "src": "assets/photos/guru.jpg", "category": "गुरु", "title": "पूज्य गुरुदेव", "sub": "श्रीमद स्वामी सत्यानंद परमहंस जी", "alt": "श्रीमद स्वामी सत्यानंद परमहंस जी" },
+    { "src": "assets/gallery-diya.svg", "category": "आरती", "title": "दीप सेवा", "sub": "संध्या आरती की तैयारी", "alt": "जलता हुआ दीपक" },
+    { "src": "assets/gallery-aarti.svg", "category": "आरती", "title": "आरती", "sub": "भक्ति और समर्पण", "alt": "आरती की थाली" },
+    { "src": "assets/gallery-marigold.svg", "category": "उत्सव", "title": "उत्सव की सजावट", "sub": "फूलों की माला एवं तोरण", "alt": "गेंदा फूलों की माला" },
+    { "src": "assets/gallery-bells.svg", "category": "मंदिर", "title": "घंटी नाद", "sub": "मंदिर प्रांगण", "alt": "मंदिर की घंटियाँ" },
+    { "src": "assets/gallery-ashram.svg", "category": "सेवा", "title": "सेवा प्रांगण", "sub": "शांति और सेवा का स्थान", "alt": "आश्रम का सेवा प्रांगण" }
+  ],
+  "festivals": [
+    { "month": "जनवरी", "title": "मकर संक्रांति", "desc": "सूर्योपासना, हवन एवं प्रसाद वितरण।", "date": "14 जनवरी" },
+    { "month": "फाल्गुन", "title": "महाशिवरात्रि", "desc": "रुद्राभिषेक, भजन एवं रात्रि जागरण।", "date": "पंचांग अनुसार" },
+    { "month": "मार्च", "title": "होली एवं फाग महोत्सव", "desc": "फाग गीत, रंगोत्सव एवं विशेष प्रसाद।", "date": "फाल्गुन पूर्णिमा" },
+    { "month": "अप्रैल", "title": "राम नवमी", "desc": "रामकथा, भजन एवं पूर्णाहुति।", "date": "चैत्र शुक्ल नवमी" },
+    { "month": "जुलाई", "title": "गुरु पूर्णिमा", "desc": "गुरु वंदन, सत्संग एवं प्रसाद।", "date": "आषाढ़ पूर्णिमा" },
+    { "month": "अगस्त – सितंबर", "title": "श्रीकृष्ण जन्माष्टमी", "desc": "झूला सजावट, भजन एवं रात्रि उत्सव।", "date": "भाद्रपद कृष्ण अष्टमी" },
+    { "month": "अक्टूबर", "title": "शरद नवरात्रि", "desc": "दुर्गा पूजन, ज्योति कलश एवं भजन।", "date": "नवरात्रि पर्व" },
+    { "month": "नवंबर", "title": "दीपावली एवं अन्नकूट", "desc": "दीपोत्सव, अन्नकूट एवं भंडारा।", "date": "कार्तिक अमावस्या" }
+  ]
+}
