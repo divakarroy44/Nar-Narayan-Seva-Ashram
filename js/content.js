@@ -100,26 +100,23 @@
 
   function renderDonation(data) {
     var box = document.getElementById("donationDetails");
-    if (!box) return;
+    var qr = document.getElementById("donationQr");
+    if (!box && !qr) return;
     var d = data.donation || {};
+    if (qr && d.qrImage) qr.src = d.qrImage;
     var rows = [];
-    var hasDetails = d.upi || d.accountNumber || d.ifsc || d.bankName;
-    if (!hasDetails) {
-      box.hidden = true;
-      return;
-    }
     if (d.upi) rows.push(["UPI", d.upi]);
     if (d.bankName) rows.push(["बैंक", d.bankName]);
     if (d.accountName) rows.push(["खाता नाम", d.accountName]);
     if (d.accountNumber) rows.push(["खाता संख्या", d.accountNumber]);
     if (d.ifsc) rows.push(["IFSC", d.ifsc]);
     if (d.branch) rows.push(["शाखा", d.branch]);
-    box.hidden = false;
-    box.innerHTML = rows
-      .map(function (row) {
+    if (box) {
+      box.hidden = false;
+      box.innerHTML = rows.map(function (row) {
         return "<li><span>" + esc(row[0]) + "</span><strong>" + esc(row[1]) + "</strong></li>";
-      })
-      .join("");
+      }).join("");
+    }
   }
 
   fetch("data/site.json", { cache: "no-store" })

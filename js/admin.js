@@ -34,14 +34,10 @@
     },
     {
       id: "timings",
-      title: "दर्शन एवं आरती समय",
-      hint: "हर पेज के टॉपबार और फुटर में दिखता है",
+      title: "सेवा जानकारी",
+      hint: "सामान्य नोट (समय के लिए आश्रम से संपर्क करें)",
       fields: [
-        { path: "timings.aartiMorning", label: "प्रातः आरती", ph: "6:00 AM" },
-        { path: "timings.aartiEvening", label: "संध्या आरती", ph: "7:00 PM" },
-        { path: "timings.darshanMorning", label: "प्रातः दर्शन", ph: "6:30 – 12:00" },
-        { path: "timings.darshanEvening", label: "सायं दर्शन", ph: "4:00 – 9:00" },
-        { path: "timings.sunday", label: "रविवार विशेष", full: true, ph: "प्रत्येक रविवार भजन संध्या" }
+        { path: "timings.note", label: "नोट", full: true, ph: "दर्शन एवं पूजा समय के लिए आश्रम से संपर्क करें।" }
       ]
     },
     {
@@ -58,10 +54,12 @@
     },
     {
       id: "donation",
-      title: "दान विवरण",
-      hint: "खाली छोड़ने पर वह पंक्ति नहीं दिखेगी",
+      title: "दान / QR / बैंक",
+      hint: "QR image ka path/URL daalein (assets/qr.png) ya UPI/bank details bharein",
       fields: [
         { path: "donation.note", label: "दान संदेश", type: "textarea", full: true },
+        { path: "donation.qrImage", label: "QR image path/URL", full: true, ph: "assets/qr.png" },
+        { path: "donation.qrNote", label: "QR ke niche note", full: true, ph: "UPI QR scan karein" },
         { path: "donation.upi", label: "UPI ID", ph: "ashram@upi" },
         { path: "donation.bankName", label: "बैंक" },
         { path: "donation.accountName", label: "खाता नाम" },
@@ -70,17 +68,7 @@
         { path: "donation.branch", label: "शाखा" }
       ]
     },
-    {
-      id: "schedule",
-      title: "दैनिक कार्यक्रम",
-      hint: "क्रम बदलने के लिए पंक्तियाँ हटाकर फिर जोड़ें",
-      list: "schedule",
-      keys: [
-        { key: "time", label: "समय", ph: "6:00 AM" },
-        { key: "name", label: "कार्यक्रम" },
-        { key: "note", label: "टिप्पणी", wide: true }
-      ]
-    },
+
     {
       id: "gallery",
       title: "गैलरी",
@@ -307,7 +295,7 @@
   function validate(data) {
     if (!data.announcement) return "घोषणा खाली नहीं हो सकती।";
     if (!data.contact || !data.contact.phoneDisplay) return "संपर्क फ़ोन भरें।";
-    if (!data.gallery || !data.gallery.length) return "गैलरी में कम से कम एक चित्र रखें।";
+    if (!Array.isArray(data.gallery)) data.gallery = [];
     return "";
   }
 

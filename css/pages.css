@@ -649,18 +649,47 @@
   color: var(--saffron-600);
 }
 
-.bank-list {
+.donation-grid {
   position: relative;
   z-index: 2;
   grid-column: 1 / -1;
   display: grid;
-  gap: 0.4rem;
-  margin: 0.4rem 0 0;
-  padding: 1rem 0 0;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  gap: 1.2rem 1.6rem;
+  align-items: start;
+  margin-top: 1rem;
+  padding-top: 1rem;
   border-top: 1px solid rgba(232, 204, 138, 0.18);
+}
+
+.donation-qr {
+  text-align: center;
+}
+
+.donation-qr img {
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto;
+  border-radius: 14px;
+  background: #fffaf0;
+  padding: 0.35rem;
+  box-shadow: 0 10px 24px -18px rgba(0,0,0,0.5);
+}
+
+.donation-qr__note {
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  color: rgba(249, 241, 224, 0.72);
+}
+
+.bank-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
   list-style: none;
   font-size: 0.9rem;
-  color: rgba(249, 241, 224, 0.82);
+  color: rgba(249, 241, 224, 0.86);
 }
 
 .bank-list li {

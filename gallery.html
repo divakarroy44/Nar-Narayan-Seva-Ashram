@@ -18,8 +18,7 @@
 
   <div class="topbar">
     <div class="container topbar__inner">
-      <p class="topbar__mantra"><span class="topbar__om">ॐ</span> नमो नारायणाय</p>
-      <p class="topbar__timing">दर्शन: प्रातः <span data-bind="timings.darshanMorning">6:30 – 12:00</span> &nbsp;•&nbsp; सायं <span data-bind="timings.darshanEvening">4:00 – 9:00</span></p>
+      <p class="topbar__mantra">जय सत्य हरि · सत्य सरलता प्रेम पवित्रता</p>
       <a class="topbar__phone" href="tel:+919800000000" data-bind-href="contact.phone" data-href-prefix="tel:">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 3.8-2 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2 3.8 1.4v2.8a2 2 0 0 1-2.2 2A17.2 17.2 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
         <span data-bind="contact.phoneDisplay">+91 98XXX XXXXX</span>
@@ -42,111 +41,6 @@
           <li><a class="nav__link" href="about.html">आश्रम परिचय</a></li>
           <li><a class="nav__link is-active" href="gallery.html" aria-current="page">गैलरी</a></li>
           <li><a class="nav__link" href="events.html">कार्यक्रम</a></li>
-          <li><a class="nav__link" href="contact.html">संपर्क</a></li>
-        </ul>
-      </nav>
-      <div class="header__actions">
-        <a class="btn btn--primary btn--sm header__cta" href="contact.html#seva">सहयोग करें</a>
-        <button class="nav-toggle" id="navToggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="primaryNav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <div class="announce">
-    <div class="container announce__inner">
-      <span class="announce__dot" aria-hidden="true"></span>
-      <p data-bind="announcement">प्रत्येक रविवार भजन संध्या · प्रतिदिन अन्नदान सेवा · जय सत्य हरी 🙏</p>
-    </div>
-  </div>
-
-  <main id="main">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <nav class="breadcrumb" aria-label="ब्रेडक्रम्ब">
-          <a href="index.html">होम</a><span>/</span><span>गैलरी</span>
-        </nav>
-        <h1>गैलरी</h1>
-        <p class="display">Moments of devotion &amp; seva</p>
-        <p style="margin-top:.8rem">मंदिर, आरती, उत्सव और सेवा — आश्रम की कुछ भावपूर्ण झलकियाँ।</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="filters" role="group" aria-label="गैलरी फ़िल्टर">
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">सभी</button>
-          <button class="filter-btn" type="button" data-filter="मंदिर" aria-pressed="false">मंदिर</button>
-          <button class="filter-btn" type="button" data-filter="गुरु" aria-pressed="false">गुरु</button>
-          <button class="filter-btn" type="button" data-filter="आरती" aria-pressed="false">आरती</button>
-          <button class="filter-btn" type="button" data-filter="उत्सव" aria-pressed="false">उत्सव</button>
-          <button class="filter-btn" type="button" data-filter="सेवा" aria-pressed="false">सेवा</button>
-        </div>
-
-        <div class="gallery-grid" id="galleryGrid">
-          <figure class="gallery-item" data-category="मंदिर" data-reveal>
-            <img src="assets/photos/hero-1.jpg" alt="नर नारायण सेवा आश्रम का दृश्य" loading="lazy">
-            <figcaption><strong>आश्रम दर्शन</strong>नर नारायण सेवा आश्रम</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="मंदिर" data-reveal style="--d:.08s">
-            <img src="assets/photos/hero-2.jpg" alt="आश्रम का प्रांगण" loading="lazy">
-            <figcaption><strong>आश्रम प्रांगण</strong>पखांजूर, कांकेर</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="मंदिर" data-reveal style="--d:.16s">
-            <img src="assets/photos/hero-3.jpg" alt="आश्रम की एक झलक" loading="lazy">
-            <figcaption><strong>आश्रम की झलक</strong>भक्ति और शांति</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="गुरु" data-reveal>
-            <img src="assets/photos/guru.jpg" alt="श्रीमद स्वामी सत्यानंद परमहंस जी" style="object-position:center 18%" loading="lazy">
-            <figcaption><strong>पूज्य गुरुदेव</strong>श्रीमद स्वामी सत्यानंद परमहंस जी</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="आरती" data-reveal style="--d:.08s">
-            <img src="assets/gallery-diya.svg" alt="जलता हुआ दीपक" loading="lazy">
-            <figcaption><strong>दीप सेवा</strong>संध्या आरती की तैयारी</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="आरती" data-reveal style="--d:.16s">
-            <img src="assets/gallery-aarti.svg" alt="आरती की थाली" loading="lazy">
-            <figcaption><strong>आरती</strong>भक्ति और समर्पण</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="उत्सव" data-reveal>
-            <img src="assets/gallery-marigold.svg" alt="गेंदा फूलों की माला" loading="lazy">
-            <figcaption><strong>उत्सव की सजावट</strong>फूलों की माला एवं तोरण</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="मंदिर" data-reveal style="--d:.08s">
-            <img src="assets/gallery-bells.svg" alt="मंदिर की घंटियाँ" loading="lazy">
-            <figcaption><strong>घंटी नाद</strong>मंदिर प्रांगण</figcaption>
-          </figure>
-          <figure class="gallery-item" data-category="सेवा" data-reveal style="--d:.16s">
-            <img src="assets/gallery-ashram.svg" alt="आश्रम का सेवा प्रांगण" loading="lazy">
-            <figcaption><strong>सेवा प्रांगण</strong>शांति और सेवा का स्थान</figcaption>
-          </figure>
-        </div>
-
-        <div class="note">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-          <p>कुछ चित्र आश्रम की वास्तविक तस्वीरें हैं और कुछ भावना-चित्र — ताकि आश्रम की शांति ऑनलाइन भी अनुभव हो सके। अपनी तस्वीरें साझा करने के लिए <a href="contact.html" style="text-decoration:underline">संपर्क करें</a>।</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tight">
-      <div class="container">
-        <div class="visit-card" data-reveal>
-          <div>
-            <p class="eyebrow eyebrow--light">गैलरी में नहीं दिखा?</p>
-            <h2>स्वयं दर्शन करें</h2>
-            <p>तस्वीरों से बेहतर है आश्रम की शांति का अनुभव। अपने परिवार सहित पधारें और आरती में सम्मिलित हों।</p>
-            <div class="visit-card__actions">
-              <a class="btn btn--light" href="events.html">आरती समय देखें</a>
-              <a class="btn btn--outline-light" href="contact.html">संपर्क करें</a>
-            </div>
-          </div>
-          <ul class="visit-facts">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
-              <span><strong>दर्शन</strong><span data-bind-template="प्रातः {timings.darshanMorning} · सायं {timings.darshanEvening}">प्रातः 6:30 – 12:00 · सायं 4:00 – 9:00</span></span>
-            </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.6"/></svg>
               <span><strong>पता</strong><span data-bind-template="{contact.addressLine2} · {contact.addressLine3}">पखांजूर, जिला कांकेर · छत्तीसगढ़ – 494776</span></span>
@@ -202,14 +96,12 @@
             <li><a href="contact.html">संपर्क</a></li>
           </ul>
         </div>
-        <div>
-          <h3>दर्शन एवं आरती</h3>
+                <div>
+          <h3>हमारा नारा</h3>
           <ul class="footer-times">
-            <li><span>मंगला आरती</span><span data-bind="timings.aartiMorning">6:00 AM</span></li>
-            <li><span>प्रातः दर्शन</span><span data-bind="timings.darshanMorning">6:30 – 12:00</span></li>
-            <li><span>भोग</span><span>12:00 PM</span></li>
-            <li><span>संध्या आरती</span><span data-bind="timings.aartiEvening">7:00 PM</span></li>
-            <li><span>सायं दर्शन</span><span data-bind="timings.darshanEvening">4:00 – 9:00</span></li>
+            <li><span>जय सत्य हरि</span><span>🙏</span></li>
+            <li><span>सत्य</span><span>सरलता</span></li>
+            <li><span>प्रेम</span><span>पवित्रता</span></li>
           </ul>
         </div>
         <div>
